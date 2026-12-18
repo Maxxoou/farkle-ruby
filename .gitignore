@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/
+.ruby-lsp/
+
+# Ruby
+.bundle/
+vendor/bundle/
+coverage/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
